@@ -1,0 +1,14 @@
+[package]
+name = "carbongraph"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+description = "Pannable node canvas with flow blocks and edges"
+publish = false
+
+[dependencies]
+egui.workspace = true
+egui_graph.workspace = true
+
+[dev-dependencies]
+eframe.workspace = true

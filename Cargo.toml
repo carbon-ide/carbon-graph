@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = ["crates/carbongraph"]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.dependencies]
+eframe = "0.34"
+egui = "0.34"
+egui_graph = "0.17"
